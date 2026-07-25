@@ -1,0 +1,46 @@
+TEACHER NOTES — CodeMasti Student Website
+=========================================
+
+Today's goal
+------------
+Students leave with a working personal site
+(HTML + CSS) they can show parents.
+
+Homework (give HOMEWORK.txt)
+----------------------------
+Students customize the site at home:
+- Replace sample name/text with their own
+- Swap photos in assets/
+- Change colors in styles.css :root
+- Pick 2 bonus tasks
+- KEEP CodeMasti branding / links
+
+Next class — Deploy
+-------------------
+Teach putting the site online (no GitHub required).
+
+Suggested flow (45–60 min):
+1. (5 min) Recap: what is "deploy"?
+2. (10 min) Check homework — open a few student sites
+3. (20 min) Deploy with Netlify Drop
+      - Go to https://app.netlify.com/drop
+      - Drag the my-first-website folder
+      - Copy the live link
+4. (10 min) Students send the link to a parent/WhatsApp
+5. (optional) Rename the Netlify site URL
+
+Backup deploy option: GitHub Pages (if time / advanced)
+
+Remind students
+---------------
+- Keep "student @ codemasti" in the navbar
+- Keep CodeMasti banner + logo
+- Folder must include index.html, styles.css, assets/
+
+Files in this project
+---------------------
+index.html     — page structure (student edits text)
+styles.css     — beginner-friendly styles (student edits colors)
+assets/        — me.jpg, about.jpg, hero-bg.jpg, logo
+HOMEWORK.txt   — student homework sheet (print or share)
+TEACHER-NOTES.txt

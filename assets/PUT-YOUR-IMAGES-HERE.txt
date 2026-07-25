@@ -1,0 +1,27 @@
+ASSETS FOLDER — Put your images here
+====================================
+
+This folder holds the pictures for your website.
+
+Replace these sample files with YOUR photos
+(keep the same file names):
+
+  me.jpg       → your portrait (hero photo)
+  about.jpg    → photo for the About section
+  hero-bg.jpg  → big background behind the hero (optional)
+
+Tips
+----
+- Use .jpg or .png files
+- Keep file names exactly as written above
+  (me.jpg not Me.JPG or my-photo.jpg)
+- After you replace a file, save and refresh
+  the preview / browser
+
+You do NOT need to change the HTML if you
+use these exact names — the page already
+looks for images inside this assets folder.
+
+HOMEWORK: replacing me.jpg (and about.jpg)
+is part of your homework — see HOMEWORK.txt
+in the main project folder.

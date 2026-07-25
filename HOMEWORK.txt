@@ -1,0 +1,104 @@
+============================================
+  CodeMasti Homework — Customize YOUR site
+  Due: next class
+============================================
+
+You already have a working website.
+This week, make it YOURS.
+
+Bring your finished folder to the next class.
+Next class we will learn how to put it ONLINE
+(deploy) so parents and friends can open it
+with a link.
+
+
+--------------------
+MUST DO (everyone)
+--------------------
+
+1) Open index.html
+   - Change every sample name "Aisha" to YOUR name
+   - Change the title in the browser tab
+   - Write YOUR headline under your name
+   - Write YOUR short line (Student · ... )
+   - Rewrite the About section in your own words
+   - Change the 3 interests to things YOU care about
+   - Put YOUR email in the Contact button
+     (change both the mailto: link AND the text)
+
+2) Open the assets folder
+   - Replace me.jpg with your photo
+   - Replace about.jpg with another photo you like
+     (family, hobby, school, project — anything safe to share)
+   - Optional: replace hero-bg.jpg with a background you like
+
+3) Open styles.css
+   - Change the colors in :root at the top
+     Try changing --accent to your favorite color
+   - Change at least ONE more style, for example:
+       • make your name bigger or smaller (.hero__brand)
+       • change section padding
+       • change button padding
+
+
+--------------------
+CHOOSE 2 BONUS TASKS
+--------------------
+
+Pick any two:
+
+A) Add a 4th interest in the Work section
+   (copy one <li class="interest">...</li> block)
+
+B) Change the button words
+   Example: "See my work" → "My projects"
+
+C) Add one new sentence in About about CodeMasti
+   Example: "I learn coding at CodeMasti."
+
+D) Change the Google Fonts (harder — ask a friend
+   or wait for next class if stuck)
+
+E) Add your school name or class in the hero
+   support line
+
+
+--------------------
+DO NOT CHANGE
+--------------------
+
+Please keep these for CodeMasti:
+
+- "student @ codemasti" under your name in the navbar
+- The CodeMasti banner near the bottom
+- The CodeMasti logo / link to https://codemasti.com
+
+
+--------------------
+HOW TO CHECK YOUR WORK
+--------------------
+
+1. Save all files
+2. Open index.html with Live Preview (or in a browser)
+3. Click About, Work, Contact — do the links jump?
+4. Do your photos show?
+5. Does it look like YOU — not Aisha?
+
+If yes → you are ready for next class!
+
+
+--------------------
+NEXT CLASS PREVIEW
+--------------------
+
+We will learn how to DEPLOY your website
+(put it on the internet) so anyone can visit it.
+
+Bring:
+- Your my-first-website folder (with your changes)
+- Your photos already inside assets/
+
+
+============================================
+  Made for CodeMasti students · codemasti.com
+============================================

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- 
+      ============================================
+      START HERE — Build a website you can show
+      proudly to your parents today!
+      ============================================
+      This project is for CodeMasti students.
+      Learn more: https://codemasti.com
+
+      How to customize:
+      1. Replace every sample text marked 👉 YOUR TURN
+      2. Open styles.css and change your colors
+      3. Put your photos in the assets/ folder (see that folder)
+      4. Right-click this file → Open with Live Preview
+         OR double-click to open in a browser
+      5. Save + refresh to see your changes
+
+      Keep the CodeMasti name & link in the footer —
+      that shows where you learned to build this!
+
+      HOMEWORK: open HOMEWORK.txt in this folder
+      and finish it before the next class.
+      Next class = how to put your site online!
+      ============================================
+    -->
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- 👉 YOUR TURN: Change "Aisha" to your name -->
+    <title>Garvit  — My Website</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+
+  <body>
+
+
+
+
+    <!-- ========== NAVIGATION ========== -->
+    <header class="site-header">
+      <div class="brand-lockup">
+        <a class="logo" href="#home">
+          <!-- 👉 YOUR TURN: Your first name -->
+          Garvit
+        </a>
+        <!-- Keep this CodeMasti credit -->
+        <a
+          class="school-tag"
+          href="https://codemasti.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          student @ codemasti
+        </a>
+      </div>
+
+      <nav class="nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- ========== HERO ========== -->
+    <!-- Full-bleed photo background — one clear first impression -->
+    <section id="home" class="hero">
+      <div class="hero__media" aria-hidden="true"></div>
+      <div class="hero__veil" aria-hidden="true"></div>
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="hero__layout">
+        <div class="hero__content">
+          <p class="hero__brand">
+            <!-- 👉 YOUR TURN: Your name (big & proud) -->
+            Garvit
+          </p>
+
+          <span class="hero__rule" aria-hidden="true"></span>
+
+          <h1 class="hero__title">
+            <!-- 👉 YOUR TURN: One short headline about you -->
+            I make bright ideas for the web.
+          </h1>
+
+          <p class="hero__support">
+            <!-- 👉 YOUR TURN: One short line about you -->
+            Student · Creator · Always curious
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#work">See my work</a>
+            <a class="btn btn--ghost" href="#contact">Say hello</a>
+          </div>
+        </div>
+
+        <!--
+          👉 YOUR TURN — Add YOUR photo:
+          Put your picture in the assets folder as: me.jpg
+          (replace the sample file — keep the same name)
+        -->
+        <figure class="hero__portrait">
+          <img
+            class="hero__portrait-img"
+            src="assets/me.jpg"
+            alt="Portrait of Aisha"
+          />
+        </figure>
+      </div>
+
+      <a class="hero__scroll" href="#about" aria-label="Scroll to about section">
+        <span>Scroll</span>
+      </a>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section">
+      <div class="section__inner">
+        <p class="section__eyebrow">About</p>
+        <h2 class="section__title">
+          <!-- 👉 YOUR TURN: About title -->
+          Hi, I’m learning to build websites
+        </h2>
+
+        <div class="about">
+          <!--
+            👉 YOUR TURN (optional):
+            Put a photo in assets/ as about.jpg
+            (or copy me.jpg and rename it about.jpg)
+          -->
+          <img
+            class="about__photo"
+            src="assets/about.jpg"
+            alt="Students working together on a project"
+          />
+
+          <p class="section__text">
+            <!-- 👉 YOUR TURN: 2–4 sentences about YOU
+                 Tip: you can mention you learn at CodeMasti! -->
+            I’m a CodeMasti student who loves drawing, football, and figuring
+            out how websites work. Today I built this page with HTML and CSS —
+            the same tools real designers use. I want to keep making things that
+            feel clear, colorful, and fun.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WORK / INTERESTS ========== -->
+    <section id="work" class="section section--band">
+      <div class="section__inner">
+        <p class="section__eyebrow">Spotlight</p>
+        <h2 class="section__title">
+          <!-- 👉 YOUR TURN: Section title -->
+          Things I care about
+        </h2>
+
+        <p class="section__lead">
+          <!-- 👉 YOUR TURN: One sentence under the title -->
+          A few things that keep me curious every week.
+        </p>
+
+        <ol class="interest-list">
+          <li class="interest">
+            <span class="interest__num" aria-hidden="true">01</span>
+            <div>
+              <h3>
+                <!-- 👉 YOUR TURN: Interest name -->
+                Drawing
+              </h3>
+              <p>
+                <!-- 👉 YOUR TURN: One sentence -->
+                I sketch characters and posters when I want new ideas.
+              </p>
+            </div>
+          </li>
+
+          <li class="interest">
+            <span class="interest__num" aria-hidden="true">02</span>
+            <div>
+              <h3>
+                <!-- 👉 YOUR TURN: Interest name -->
+                Football
+              </h3>
+              <p>
+                <!-- 👉 YOUR TURN: One sentence -->
+                Teamwork on the field taught me how to practice and improve.
+              </p>
+            </div>
+          </li>
+
+          <li class="interest">
+            <span class="interest__num" aria-hidden="true">03</span>
+            <div>
+              <h3>
+                <!-- 👉 YOUR TURN: Interest name -->
+                Coding
+              </h3>
+              <p>
+                <!-- 👉 YOUR TURN: One sentence -->
+                HTML and CSS let me turn imagination into a real website.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section section--contact">
+      <div class="section__inner">
+        <p class="section__eyebrow">Contact</p>
+        <h2 class="section__title">
+          <!-- 👉 YOUR TURN: Contact title -->
+          Want to say hi?
+        </h2>
+
+        <p class="section__text">
+          <!-- 👉 YOUR TURN: Invite people to reach out -->
+          I’d love to share what I’m building — parents, teachers, and friends
+          are welcome to write to me.
+        </p>
+
+        <!-- 👉 YOUR TURN: Put your real email in BOTH places below -->
+        <a class="btn btn--primary btn--large" href="mailto:aisha@example.com">
+          aisha@example.com
+        </a>
+      </div>
+    </section>
+
+    <!-- ========== CODEMASTI CREDIT (please keep) ========== -->
+    <aside class="codemasti-banner">
+      <div class="codemasti-banner__inner">
+        <p class="codemasti-banner__label">Built with pride at</p>
+        <a
+          class="codemasti-banner__brand"
+          href="https://codemasti.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="CodeMasti — visit website"
+        >
+          <img
+            class="codemasti-banner__logo"
+            src="assets/codemastilogowithoutbg.png"
+            alt="CodeMasti — Think. Solve. Create."
+          />
+        </a>
+        <p class="codemasti-banner__text">
+          Online coding classes for school students — learn by building real
+          projects.
+        </p>
+        <a
+          class="btn btn--primary"
+          href="https://codemasti.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Visit codemasti.com
+        </a>
+      </div>
+    </aside>
+
+    <footer class="site-footer">
+      <p class="site-footer__line">
+        <!-- 👉 YOUR TURN: Replace the student name only -->
+        Made with HTML &amp; CSS by
+        <span class="footer__student">Aisha</span>
+        at
+      </p>
+      <a
+        class="site-footer__logo-link"
+        href="https://codemasti.com"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="CodeMasti"
+      >
+        <img
+          class="site-footer__logo"
+          src="assets/codemastilogowithoutbg.png"
+          alt="CodeMasti"
+        />
+      </a>
+      <p class="site-footer__year">2026</p>
+    </footer>
+  </body>
+</html>
